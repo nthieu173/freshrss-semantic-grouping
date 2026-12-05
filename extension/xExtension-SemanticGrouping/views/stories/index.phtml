@@ -94,15 +94,10 @@ $storyBox = static function (array $story, bool $nested) use ($articleList, $mar
 					· <?= $span($story['first'], $story['last']) ?> · updated <?= $ago($story['last']) ?> ago
 				</div>
 			</div>
+			<?php $markReadForm($story['articles'], 'Mark story read'); ?>
 		</header>
 		<div class="collapsible-body">
 			<?php $articleList($story['articles']); ?>
-			<footer class="story-actions">
-				<?php if ($label > 0) { ?>
-				<a class="btn" href="<?= $labelUrl($label) ?>"><?= _i('view-normal') ?> Read the story</a>
-				<?php } ?>
-				<?php $markReadForm($story['articles'], 'Mark story read'); ?>
-			</footer>
 		</div>
 	</section>
 <?php };
@@ -157,14 +152,10 @@ $storyBox = static function (array $story, bool $nested) use ($articleList, $mar
 								<?= $plural(count($item['related']), 'article') ?> not part of any story
 							</div>
 						</div>
+						<?php $markReadForm($item['related'], 'Mark all read'); ?>
 					</header>
 					<div class="collapsible-body">
 						<?php $articleList($item['related']); ?>
-						<?php if ($looseUnread > 0) { ?>
-						<footer class="story-actions">
-							<?php $markReadForm($item['related'], 'Mark all read'); ?>
-						</footer>
-						<?php } ?>
 					</div>
 				</section>
 				<?php } ?>

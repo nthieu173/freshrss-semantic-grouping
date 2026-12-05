@@ -102,16 +102,6 @@
 	white-space: nowrap;
 }
 
-.semantic-stories .story-actions {
-	display: flex;
-	gap: 0.5rem;
-	padding: 0.4rem 1rem 0.8rem;
-}
-
-.semantic-stories .story-actions form {
-	display: inline;
-}
-
 @media (max-width: 840px) {
 	#stream.semantic-stories {
 		padding: 0.5rem;
@@ -235,7 +225,16 @@
 	margin-bottom: 0.25rem;
 }
 
-.semantic-stories .topic-header .stories-mark-read {
+/* "Mark … read" sits at the right of its topic or story header. */
+.semantic-stories .collapsible-header .stories-mark-read {
 	flex: none;
+}
+
+.semantic-stories .topic-header .stories-mark-read {
 	margin-top: 0.35rem;
+}
+
+/* FreshRSS pins any button in a box title to the right edge, over the title. */
+.semantic-stories .story .box-title .stories-mark-read .btn {
+	position: static;
 }
