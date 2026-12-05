@@ -1,6 +1,6 @@
 # The FreshRSS release every test, CI job and release note uses. Change it here
 # only; the scripts read it from the environment.
-FRESHRSS_VERSION ?= 1.30.4
+FRESHRSS_VERSION ?= 1.31.0
 IMAGE_METADATA ?= image-metadata.json
 
 .PHONY: test test/all test/fast test/php test/worker test/postgres test/compatibility test/smoke test/integration

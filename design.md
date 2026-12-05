@@ -267,6 +267,6 @@ and published mappings.
 - [FreshRSS extension documentation](https://freshrss.github.io/FreshRSS/en/developers/03_Backend/05_Extensions.html)
 - [FreshRSS article filtering](https://freshrss.github.io/FreshRSS/en/users/10_filter.html)
 - [FreshRSS saved user queries](https://freshrss.github.io/FreshRSS/en/users/user_queries.html)
-- [FreshRSS maintenance-hook timing](https://github.com/FreshRSS/FreshRSS/blob/1.30.4/app/Controllers/feedController.php#L891-L938)
+- [FreshRSS maintenance-hook timing](https://github.com/FreshRSS/FreshRSS/blob/1.31.0/app/Controllers/feedController.php#L891-L938)
 - [SemHash](https://github.com/MinishLab/semhash)
 - [Model2Vec](https://github.com/MinishLab/model2vec)
